@@ -6,6 +6,8 @@ Built for the Arbitrum Open House São Paulo buildathon (Feb 8–28, 2027).
 
 ## Live on Arbitrum Sepolia
 
+**Code: https://github.com/Alafedoyinsola/consorcio-onchain**
+
 **App: https://consorcio-onchain.vercel.app** (connect MetaMask on Arbitrum Sepolia; **+ 5.000 USDG de teste** gives
 test dollars).
 
