@@ -49,7 +49,8 @@ each pay a monthly installment into a common fund. Every month an assembly (*ass
 credit by **random draw** (*sorteio*), and another by **highest bid** (*lance*, prepaying future installments). Everyone
 keeps paying until the end, so everyone gets their credit eventually.
 
-It is a large, regulated market (Banco Central do Brasil, Lei 11.795/2008), but members have to trust the administrator
+It is a large, regulated market (Banco Central do Brasil, Lei 11.795/2008): 13.9 million active participants and
+R$ 454 billion in credits sold in the first nine months of 2026, per ABAC (see [Pitch](#pitch-in-one-line)). But members have to trust the administrator
 with three things they can't see:
 
 1. **The draw.** Results come from the administrator's systems or an offline lottery reading.
@@ -222,7 +223,10 @@ real request on Arbitrum Sepolia (see [Live on Arbitrum Sepolia](#live-on-arbitr
 
 ## Pitch in one line
 
-> R$ 300+ bilhões em créditos de consórcio, e ninguém consegue auditar o sorteio. Nós colocamos o consórcio inteiro
-> onchain.
+> R$ 454 bilhões em cartas de consórcio vendidas em nove meses e 13,9 milhões de participantes, e ninguém consegue
+> auditar o sorteio. Nós colocamos o consórcio inteiro onchain.
 
-(Check the market-size figure against ABAC's latest report before pitching; it is a placeholder.)
+**Market (ABAC, Jan–Sep 2026):** 13.93 million active participants (+14.2% YoY); R$ 454.13 billion in credits sold
+(+23.7%); 4.37 million quotas sold; 1.33 million members contemplated; R$ 97.83 billion in credit paid out. Real estate is
+the largest segment by value (R$ 275 billion), light vehicles by participants (5.72 million). Source:
+[ABAC, Sistema de Consórcios em setembro 2026](https://blog.abac.org.br/drops-de-mercado/sistema-de-consorcios-em-setembro-2026-dados-economicos).
