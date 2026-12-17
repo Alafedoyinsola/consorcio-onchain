@@ -1,0 +1,21 @@
+{
+  "name": "consorcio-web",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "deploy:local": "node scripts/deploy-local.mjs",
+    "sepolia:finish": "node scripts/sepolia-finish.mjs",
+    "dev:sepolia": "vite --mode sepolia",
+    "build:sepolia": "tsc --noEmit && vite build --mode sepolia && node -e \"require('fs').rmSync('dist/deployment.json',{force:true})\""
+  },
+  "dependencies": {
+    "viem": "2.58.14"
+  },
+  "devDependencies": {
+    "typescript": "^7.0.2",
+    "vite": "8.4.4"
+  }
+}

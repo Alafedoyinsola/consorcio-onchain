@@ -1,0 +1,10 @@
+node_modules/
+contracts/out/
+contracts/cache/
+contracts/broadcast/
+contracts/b/
+web/dist/
+.env
+contracts/.testers.json
+contracts/vrf-sub-id.txt
+web/.vercel

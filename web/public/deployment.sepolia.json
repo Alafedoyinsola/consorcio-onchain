@@ -1,0 +1,11 @@
+{
+  "chainId": 421614,
+  "explorer": "https://sepolia.arbiscan.io",
+  "factory": "0xfE00C541DD9F85c20beB29f44753Ec559a39FeE2",
+  "mode": "wallet",
+  "randomness": "0x6C94179aaf4e5E0F6377a9af1EEa46Ab69201d3d",
+  "rpc": "https://sepolia-rollup.arbitrum.io/rpc",
+  "sampleGroup": "0x53f2A3270f181156A3C74FB7a292Fdffb2836f67",
+  "usdg": "0x88693815E7433aFFa2b52b41eF702264C00a0957",
+  "fromBlock": 338479813
+}

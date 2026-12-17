@@ -1,0 +1,9 @@
+{
+  "chainId": 31337,
+  "rpc": "http://127.0.0.1:8545",
+  "mode": "local",
+  "usdg": "0x0165878A594ca255338adfa4d48449f69242Eb8F",
+  "randomness": "0xa513E6E4b8f2a923D98304ec87F64353C4D5C853",
+  "factory": "0x2279B7A0a67DB372996a5FaB50D91eAA73d2eBe6",
+  "sampleGroup": "0x94099942864EA81cCF197E9D71ac53310b1468D8"
+}
