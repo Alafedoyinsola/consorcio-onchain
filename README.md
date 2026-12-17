@@ -8,6 +8,10 @@ Built for the Arbitrum Open House São Paulo buildathon (Feb 8–28, 2027).
 
 **Code: https://github.com/Alafedoyinsola/consorcio-onchain**
 
+**Demo video (1:41): [demo/consorcio-demo.mp4](demo/consorcio-demo.mp4)**, recorded on the live site: create a group, buy
+a quota, bid, hold the assembly, Chainlink VRF draws the winner, the losing bid is refunded, the credit goes to the seller.
+Re-record with `node scripts/demo-video.mjs` from `web/`.
+
 **App: https://consorcio-onchain.vercel.app** (connect MetaMask on Arbitrum Sepolia; **+ 5.000 USDG de teste** gives
 test dollars).
 

@@ -8,3 +8,5 @@ web/dist/
 contracts/.testers.json
 contracts/vrf-sub-id.txt
 web/.vercel
+demo/raw/
+demo/*.webm
